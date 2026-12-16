@@ -1,0 +1,12 @@
+{
+  "validuser": {
+    "name": "Shanmathi",
+    "email": "shanmathi@test.com",
+    "expectedresult": 200
+  },
+  "invaliduser": {
+    "name": "Kavya",
+    "email": "kavya@tes",
+     "expectedresult": 400
+  }
+}

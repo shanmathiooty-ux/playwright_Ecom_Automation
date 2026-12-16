@@ -1,0 +1,14 @@
+[
+    {
+        "amount": 100,
+        "currency": "INR"
+    },
+    {
+        "amount": 500,
+        "currency": "INR"
+    },
+    {
+        "amount": 1000,
+        "currency": "USD"
+    }
+]

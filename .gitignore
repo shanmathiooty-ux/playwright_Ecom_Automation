@@ -1,0 +1,14 @@
+node_modules/
+playwright-report/
+test-results/
+reports/
+blob-report/
+playwright/.cache/
+logs/
+db/*.db
+db/*.db-wal
+db/*.db-shm
+.env
+allure-report/
+allure-results/
+playwright/.auth/
